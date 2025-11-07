@@ -1,0 +1,103 @@
+/* ---------- Page Container ---------- */
+.newpost-container {
+  max-width: 650px;
+  margin: 40px auto;
+  background-color: whitesmoke; /* soft light background */
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px lightgray; /* gentle shadow */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------- Heading ---------- */
+.newpost-container h2 {
+  text-align: left;
+  font-size: 1.8rem;
+  color: black;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* ---------- Section Titles ---------- */
+.post-type label,
+.form-section h4 {
+  font-weight: bold;
+  color: darkslategray;
+}
+
+/* ---------- Section Description ---------- */
+.note {
+  font-size: 0.9rem;
+  color: dimgray;
+  margin-bottom: 15px;
+}
+
+/* ---------- Radio Buttons ---------- */
+.post-type {
+  margin-bottom: 20px;
+}
+
+.post-type label {
+  margin-right: 15px;
+  color: black;
+}
+
+/* ---------- Form Area ---------- */
+.form-section {
+  background-color: white;
+  border: 1px solid lightgray;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  color: black;
+  margin-top: 15px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid silver;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background-color: white;
+  color: black;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* ---------- Button ---------- */
+button {
+  margin-top: 20px;
+  width: 100%;
+  background-color: gray;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: dimgray;
+}
+
+/* ---------- Messages ---------- */
+.message {
+  margin-top: 10px;
+  font-weight: bold;
+  color: darkgreen; /* success message */
+}
+
+.message.error {
+  color: darkred; /* for validation errors */
+}
